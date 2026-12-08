@@ -54,8 +54,20 @@ body {
   border: none;
   margin: 16px auto 38px auto;
 }
-@media screen {min-width: 768px} {
+.button {
+  width: 280px;
+  height: 64px;
+  background-color: var(--primary-color);
+  border-radius: 16px;
+  color: var(--background-secondary-color);
+  font-weight: var(--title-weight);
+  font-size: 20px;
+  text-decoration: none;
+  line-height: 64px;
+  display: inline-block;
+}
+@media screen and (min-width: 768px) {
   .section-title h2 {
-    font-size: 32px; }
-
+    font-size: 32px;
+  }
 }
