@@ -57,7 +57,7 @@ body {
 .button {
   width: 280px;
   height: 64px;
-  background-color: var(--primary-color);
+  background-color: var(--secondary-color);
   border-radius: 16px;
   color: var(--background-secondary-color);
   font-weight: var(--title-weight);
@@ -69,5 +69,10 @@ body {
 @media screen and (min-width: 768px) {
   .section-title h2 {
     font-size: 32px;
+  }
+}
+@media screen and (min-width: 1920px) {
+  .button.hover {
+    background-color: var(--primary-color);
   }
 }
