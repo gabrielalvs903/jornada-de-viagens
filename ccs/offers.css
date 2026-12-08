@@ -1,0 +1,31 @@
+.card {
+  color: var(--text-secondary-color);
+  background-color: black;
+  width: 312px;
+  height: 288px;
+  box-sizing: border-box;
+  text-align: center;
+  background-image:;
+  padding: 24px 16px;
+  border-radius: 16px;
+}
+.card header {
+  background-color: transparent;
+  display: block;
+  position: static;
+}
+.card header p {
+  font-size: 20px;
+  font-weight: var(--text-weight);
+}
+.card header h3 {
+  font-size: 40px;
+  font-weight: var(--title-weight);
+  margin: 8px 0 0 0;
+}
+.card header span {
+  font-size: 32px;
+  font-weight: var(--title-weight);
+  margin-top: 14px;
+  display: inline-block;
+}

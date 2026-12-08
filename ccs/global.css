@@ -36,4 +36,26 @@ button {
 }
 body {
   font-family: "Montserrat";
+  color: var(--text-primary-color);
+}
+.section-title h2 {
+  font-size: 38px;
+  font-weight: var(--title-weight);
+  text-align: center;
+  margin: 0px;
+  color: var(--text-primary-color);
+}
+.section-title hr {
+  width: 200px;
+  height: 6px;
+  background-color: var(--secondary-color);
+  width: 180px;
+  height: 4px;
+  border: none;
+  margin: 16px auto 38px auto;
+}
+@media screen {min-width: 768px} {
+  .section-title h2 {
+    font-size: 32px; }
+
 }
