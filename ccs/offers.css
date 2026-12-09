@@ -31,6 +31,23 @@
   margin-top: 14px;
   display: inline-block;
 }
+.card.San-Andreas {
+  background-image: url(../img/san.andreas624.jpg);
+  background-size: cover;
+  align-items: center;
+}
+.card.Paraiba {
+  background-image: url(../img/paraiba624.jpg);
+  background-size: cover;
+}
+.card.japao {
+  background-image: url(../img/new.img624.jpg);
+  background-size: cover;
+}
+.card.Manaus {
+  background-image: url(../img/maceio624.jpg);
+  background-size: cover;
+}
 @media screen and (min-width: 1920px) {
   .card {
     width: 588px;
